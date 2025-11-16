@@ -1,0 +1,13 @@
+﻿# Angular / Node
+node_modules/
+dist/
+.angular/
+
+# IDE
+.vscode/
+.idea/
+
+# Maven / Java
+target/
+*.log
+.mvn/wrapper/maven-wrapper.jar
